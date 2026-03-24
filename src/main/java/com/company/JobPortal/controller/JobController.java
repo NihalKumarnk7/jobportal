@@ -1,5 +1,5 @@
-package com.company.JobPortal.controller;
+// package com.company.JobPortal.controller;
 
-public class JobController {
+// public class JobController {
     
-}
+// }

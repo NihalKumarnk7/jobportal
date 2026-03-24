@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Job Portal - Home</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <h1>Welcome to Job Portal</h1>
+    <p>Hello, <span th:text="${#authentication.name}">User</span>!</p>
+    <a href="/logout">Logout</a>
+</body>
+</html>
